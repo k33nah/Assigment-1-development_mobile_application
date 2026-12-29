@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>MyCard | Digital Business Card</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <a href="#home" class="brand">MyCard</a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About Me</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#contact" class="nav-link contact-link">
+                My Contact
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="page">
+
+            <div class="hero">
+
+                <div class="hero-image">
+                    <div class="portrait">
+                        <span class="avatar-fallback">NA</span>
+
+                        <img src="assets/profile photo.png"
+                             alt="My profile picture"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="hero-content">
+                    <p class="eyebrow">Digital Business Card</p>
+
+                    <h1>Nur Aqilah Sakeenah Binti Mohamat Nor</h1>
+
+                    <p class="subtitle">
+                        Interactive Media Technology Student
+                    </p>
+
+                    <div class="button-group">
+                        <a href="#contact" class="btn">
+                            Contact Me
+                        </a>
+
+                        <a href="#portfolio" class="btn btn-outline">
+                            View Portfolio
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <h2>About Me</h2>
+
+            <div class="about-summary">
+                <p>
+                    Hi! I am an Interactive Media Technology student
+                    who enjoys creative design,video editing and exploring new digital media
+                    technologies.
+                </p>
+            </div>
+
+            <div class="home-grid">
+
+                <a href="#education" class="home-card">
+                    <h3>Education & Skills</h3>
+                    <p>
+                        My academic background and skills.
+                    </p>
+                    <span class="card-link">Explore Education →</span>
+                </a>
+
+                <a href="#portfolio" class="home-card">
+                    <h3>Experience & Portfolio</h3>
+                    <p>
+                        Explore my creative projects and
+                        multimedia assignments.
+                    </p>
+                    <span class="card-link">View Projects →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        
+        <section id="about" class="page">
+
+            <h1>About Me</h1>
+
+            <div class="panel">
+                <h2>Personal Profile</h2>
+
+                <p>
+                    My name is Nur Aqilah Sakeenah.
+                    I am an Interactive Media Technology student
+                    with an interest in digital design, creative
+                    media and interactive technology.
+                </p>
+
+                <h2>My Interests</h2>
+
+                <p>
+                    I enjoy editing video,taking photo,
+                    exploring creative ideas and learning new
+                    design software.
+                </p>
+
+                <button type="button"
+                        id="hobbyButton"
+                        aria-controls="hobbies"
+                        aria-expanded="false">
+                    Show Hobbies
+                </button>
+
+                <div id="hobbies" class="detail-box" hidden>
+                    <ul>
+                        <li>Watching Movies</li>
+                        <li>Hiking</li>
+                        <li>Exploring Creative Design</li>
+                        <li>Editing Vlog</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+       
+        <section id="education" class="page">
+
+            <h1>Education & Skills</h1>
+
+            <div class="panel">
+                <h2>Education</h2>
+
+                <p>
+                  <p></p>
+                    2021 Sijil Pelajaran Malaysia SPM| Smk Tengku Mahmud Iskandar
+                    <p></p>
+                    2022-2024 Sijil Tinggi Persekolahan Malaysia STPM| Smk Tengku Mahmud Iskandar
+                    <p></p>
+                    2024-2027 Banchelor In Interactive Media Technology With Honours| Universiti Malaysia Perlis
+                </p>
+            </div>
+
+            <div class="panel">
+                <h2>Skills</h2>
+
+                <div class="skills">
+                    <span>Graphic Design</span>
+                    <span>Video Editing</span>
+                    <span>Photography</span>
+                    <span>Video Content Creation</span>
+                    <span>Live Hosting</span>  
+                </div>
+            </div>
+
+        </section>
+
+        
+        <section id="portfolio" class="page">
+
+            <h1>My Portfolio</h1>
+
+            <p>Some of my academic projects.</p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>3D Project</span>
+                        <img src="assets/poster coding.png"
+                             alt="poster"
+                             onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="project-content">
+                        <h2>Poster</h2>
+                        <p>Graphic Design</p>
+
+                        <button type="button"
+                                class="detail-button"
+                                aria-controls="project1"
+                                aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <div id="project1"
+                             class="detail-box" hidden>
+                            <p>
+                                I have produced several posters for previous assignments, I used software Adobe Illustrator and Canva.
+                            </p>
+                        </div>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>Advertisement</span>
+                        <img src="assets/editing video.png"
+                             alt="creative video"
+                             onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="project-content">
+                        <h2>Creative Video</h2>
+                        <p>Video Production · Advertising</p>
+
+                        <button type="button"
+                                class="detail-button"
+                                aria-controls="project2"
+                                aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <div id="project2"
+                             class="detail-box" hidden>
+                            <p>
+                                Everything from the raw footage I recorded myself to the editing process, 
+                                including background music and text with inspiration from content I found on social media.
+                            </p>
+                        </div>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>AR Project</span>
+                        <img src="assets/photography.png"
+                             alt="photo"
+                             onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="project-content">
+                        <h2>Photo</h2>
+                        <p>Photography</p>
+
+                        <button type="button"
+                                class="detail-button"
+                                aria-controls="project3"
+                                aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <div id="project3"
+                             class="detail-box" hidden>
+                            <p>
+                                The images produced are captured with specific elements in 
+                                mind such as lighting and the composition of the main subject
+                                all of which play a crucial role in achieving high quality results.
+                            </p>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="page">
+
+            <h1>My Contact</h1>
+
+            <div class="panel">
+                <h2>Get in Touch</h2>
+
+                <p>
+                    Click the button below to view my
+                    contact information.
+                </p>
+
+                <button type="button"
+                        id="contactButton"
+                        aria-controls="contactDetails"
+                        aria-expanded="false">
+                    Show Contact Details
+                </button>
+
+                <div id="contactDetails"
+                     class="detail-box" hidden>
+
+                    <p>Email: aqilahsakeenah@gmail.com</p>
+                    <p>Phone: 011-59655587</p>
+                    <p>Instagram: _k33nah</p>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Digital Business Card</p>
+    </footer>
+
+</body>
+</html>
